@@ -27,7 +27,7 @@ WHERE id_kategori IN (1, 2);
 -- KI-04: Audit pelanggan tanpa nomor HP (IS NULL)
 -- Pertanyaan: Pelanggan siapa saja yang belum mengisi nomor HP?
 -- Hasil yang diharapkan: Daftar pelanggan dengan kolom nomor HP bernilai kosong/NULL.
-SELECT id_pelanggan, nama_lengkap, email 
+SELECT id_pelanggan, nama_lengkap, nomor_hp 
 FROM pelanggan 
 WHERE nomor_hp IS NULL;
 
